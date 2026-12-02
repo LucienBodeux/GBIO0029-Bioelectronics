@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "Arduino_MountingHole") (type "KiCad") (uri "${KIPRJMOD}/Arduino_MountingHole.pretty") (options "") (descr ""))
 	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/Library.pretty") (options "") (descr ""))
+	(lib (name "Keystone") (type "KiCad") (uri "${KIPRJMOD}/Library/Keystone") (options "") (descr ""))
 )
