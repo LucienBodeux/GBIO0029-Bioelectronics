@@ -3557,7 +3557,7 @@
 				)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "680p"
 			(at 58.42 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5167,7 +5167,7 @@
 				)
 			)
 		)
-		(property "Value" "3k"
+		(property "Value" "20k"
 			(at 107.95 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5740,7 +5740,7 @@
 				)
 			)
 		)
-		(property "Value" "3k"
+		(property "Value" "20k"
 			(at 107.95 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6726,7 +6726,7 @@
 				)
 			)
 		)
-		(property "Value" "560k"
+		(property "Value" "2Meg"
 			(at 55.88 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7810,7 +7810,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4k"
 			(at 50.8 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
